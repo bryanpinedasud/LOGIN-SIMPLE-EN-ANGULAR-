@@ -1,0 +1,18 @@
+### Obtener CSRF
+GET https://localhost:7163/api/auth/csrf
+
+### Login correcto
+POST https://localhost:7163/api/auth/login
+Content-Type: application/json
+X-XSRF-TOKEN: {{XSRF-TOKEN}}
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+### Quién soy
+GET https://localhost:7163/api/auth/me
+
+### Logout
+POST https://localhost:7163/api/auth/logout
